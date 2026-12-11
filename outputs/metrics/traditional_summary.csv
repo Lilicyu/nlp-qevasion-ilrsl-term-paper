@@ -1,0 +1,14 @@
+﻿model,label,accuracy,macro_p,macro_r,macro_f1
+qevasion_majority,"多数类基线
+(Majority)",0.6688,0.2229,0.3333,0.2672
+qevasion_tfidf_lr_no_weight,"TF-IDF+LR
+(无类别加权)",0.6818,0.7521,0.3864,0.3784
+qevasion_tfidf_lr_answer_only,"TF-IDF+LR
+(仅输入回答)",0.4935,0.4455,0.4578,0.4461
+qevasion_tfidf_lr_unigram,"TF-IDF+LR
+(Unigram+加权)",0.5195,0.4063,0.4372,0.4147
+qevasion_tfidf_lr_main,"TF-IDF+LR主基线
+(1-2gram+加权)",0.513,0.4468,0.4623,0.4502
+qnli_majority,QNLI多数类,0.4946,0.2473,0.5,0.3309
+qnli_tfidf_frozen_vocab,QNLI冻结词表迁移,0.5567,0.5571,0.557,0.5564
+qnli_tfidf_lr_adapted,QNLI适配重训TF-IDF,0.5783,0.5787,0.5776,0.5766

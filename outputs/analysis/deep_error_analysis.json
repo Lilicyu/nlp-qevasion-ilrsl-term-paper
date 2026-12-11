@@ -1,0 +1,88 @@
+{
+  "best_model_name": "qevasion_deberta_improved_seed42",
+  "total_test_samples": 308,
+  "total_errors": 113,
+  "error_pair_counts": {
+    "Ambivalent Reply -> Clear Reply": 64,
+    "Clear Reply -> Ambivalent Reply": 18,
+    "Ambivalent Reply -> Clear Non-Reply": 15,
+    "Clear Reply -> Clear Non-Reply": 7,
+    "Clear Non-Reply -> Ambivalent Reply": 7,
+    "Clear Non-Reply -> Clear Reply": 2
+  },
+  "length_bucket_metrics": [
+    {
+      "bucket": "短回答 (<=150词)",
+      "count": 93,
+      "accuracy": 0.5484,
+      "macro_f1": 0.516
+    },
+    {
+      "bucket": "中等回答 (151-350词)",
+      "count": 94,
+      "accuracy": 0.5745,
+      "macro_f1": 0.5996
+    },
+    {
+      "bucket": "长回答 (>350词)",
+      "count": 121,
+      "accuracy": 0.7438,
+      "macro_f1": 0.4826
+    }
+  ],
+  "leakage_stress_test": {
+    "overlap_samples": 118,
+    "overlap_accuracy": 0.5932,
+    "overlap_macro_f1": 0.4801,
+    "unseen_samples": 190,
+    "unseen_accuracy": 0.6579,
+    "unseen_macro_f1": 0.6288
+  },
+  "fine_grained_evasion_accuracy": {
+    "Claims ignorance": {
+      "count": 8,
+      "accuracy": 0.625,
+      "error_count": 3
+    },
+    "Clarification": {
+      "count": 4,
+      "accuracy": 0.5,
+      "error_count": 2
+    },
+    "Declining to answer": {
+      "count": 12,
+      "accuracy": 0.6667,
+      "error_count": 4
+    },
+    "Deflection": {
+      "count": 21,
+      "accuracy": 0.7619,
+      "error_count": 5
+    },
+    "Dodging": {
+      "count": 54,
+      "accuracy": 0.6296,
+      "error_count": 20
+    },
+    "Explicit": {
+      "count": 91,
+      "accuracy": 0.6264,
+      "error_count": 34
+    },
+    "General": {
+      "count": 52,
+      "accuracy": 0.6154,
+      "error_count": 20
+    },
+    "Implicit": {
+      "count": 60,
+      "accuracy": 0.6333,
+      "error_count": 22
+    },
+    "Partial/half-answer": {
+      "count": 6,
+      "accuracy": 0.5,
+      "error_count": 3
+    }
+  }
+}

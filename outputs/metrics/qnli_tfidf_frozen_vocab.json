@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.5567,
+  "macro_precision": 0.5571,
+  "macro_recall": 0.557,
+  "macro_f1": 0.5564,
+  "per_class": {
+    "Contains Answer": {
+      "label_id": 0,
+      "support": 2702,
+      "precision": 0.5485,
+      "recall": 0.5855,
+      "f1": 0.5664
+    },
+    "No Answer": {
+      "label_id": 1,
+      "support": 2761,
+      "precision": 0.5657,
+      "recall": 0.5284,
+      "f1": 0.5464
+    }
+  },
+  "confusion_matrix": [
+    [
+      1582,
+      1120
+    ],
+    [
+      1302,
+      1459
+    ]
+  ],
+  "meta": {
+    "model_type": "Frozen QEvasion TF-IDF Vocab + QNLI LR",
+    "seed": 42
+  }
+}

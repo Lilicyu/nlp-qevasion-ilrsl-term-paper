@@ -1,0 +1,9 @@
+{
+  "best_model_name": "qevasion_deberta_improved_seed42",
+  "correct_count": 195,
+  "error_count": 113,
+  "correct_mean_prob": 0.7452,
+  "error_mean_prob": 0.677,
+  "high_conf_errors_gt_0.8": 31,
+  "high_conf_error_rate_pct": 27.43
+}

@@ -1,0 +1,27 @@
+{
+  "base_name": "qevasion_deberta_improved",
+  "seeds": [
+    42,
+    2024
+  ],
+  "per_seed": [
+    {
+      "seed": 42,
+      "accuracy": 0.6331,
+      "macro_f1": 0.5756,
+      "macro_p": 0.5581,
+      "macro_r": 0.6362
+    },
+    {
+      "seed": 2024,
+      "accuracy": 0.6234,
+      "macro_f1": 0.5613,
+      "macro_p": 0.5399,
+      "macro_r": 0.608
+    }
+  ],
+  "accuracy_mean": 0.6282,
+  "accuracy_std": 0.0049,
+  "macro_f1_mean": 0.5685,
+  "macro_f1_std": 0.0071
+}

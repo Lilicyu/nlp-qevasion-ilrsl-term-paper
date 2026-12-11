@@ -1,0 +1,59 @@
+{
+  "accuracy": 0.5195,
+  "macro_precision": 0.4063,
+  "macro_recall": 0.4372,
+  "macro_f1": 0.4147,
+  "per_class": {
+    "Clear Reply": {
+      "label_id": 0,
+      "support": 79,
+      "precision": 0.2553,
+      "recall": 0.3038,
+      "f1": 0.2775
+    },
+    "Ambivalent Reply": {
+      "label_id": 1,
+      "support": 206,
+      "precision": 0.7135,
+      "recall": 0.6165,
+      "f1": 0.6615
+    },
+    "Clear Non-Reply": {
+      "label_id": 2,
+      "support": 23,
+      "precision": 0.25,
+      "recall": 0.3913,
+      "f1": 0.3051
+    }
+  },
+  "confusion_matrix": [
+    [
+      24,
+      45,
+      10
+    ],
+    [
+      62,
+      127,
+      17
+    ],
+    [
+      8,
+      6,
+      9
+    ]
+  ],
+  "meta": {
+    "model_type": "TF-IDF + LogisticRegression",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "class_weight": "balanced",
+    "input_mode": "qa",
+    "vocab_size": 11614,
+    "max_features": 30000,
+    "seed": 42,
+    "elapsed_sec": 5.37
+  }
+}

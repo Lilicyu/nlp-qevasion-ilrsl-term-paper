@@ -1,0 +1,38 @@
+{
+  "model": "qevasion_deberta_improved_seed42",
+  "recovered_total": 118,
+  "groups": [
+    {
+      "president": "Unknown (全新采访)",
+      "count": 190,
+      "accuracy": 0.6579,
+      "macro_f1_3cls": 0.6288,
+      "present_classes": 3,
+      "macro_f1_present": 0.6288
+    },
+    {
+      "president": "George W. Bush",
+      "count": 87,
+      "accuracy": 0.5747,
+      "macro_f1_3cls": 0.4598,
+      "present_classes": 3,
+      "macro_f1_present": 0.4598
+    },
+    {
+      "president": "Barack Obama",
+      "count": 29,
+      "accuracy": 0.6552,
+      "macro_f1_3cls": 0.4259,
+      "present_classes": 2,
+      "macro_f1_present": 0.6389
+    },
+    {
+      "president": "Donald J. Trump",
+      "count": 2,
+      "accuracy": 0.5,
+      "macro_f1_3cls": 0.2222,
+      "present_classes": 2,
+      "macro_f1_present": 0.3333
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "final_calibrated_test_acc": 0.7338,
+  "final_calibrated_test_macro_f1": 0.6647,
+  "final_calibrated_confusion_matrix": [
+    [
+      44,
+      33,
+      2
+    ],
+    [
+      30,
+      167,
+      9
+    ],
+    [
+      0,
+      8,
+      15
+    ]
+  ],
+  "purity_conflicts_train": 0,
+  "train_total": 3448,
+  "extra_significance_tests": {
+    "FinalCal_vs_LabReport_05756": {
+      "macro_f1_new": 0.6647,
+      "macro_f1_ref": 0.5756,
+      "delta_macro_f1": 0.0891,
+      "bootstrap_ci95": [
+        0.024,
+        0.1541
+      ],
+      "bootstrap_p_one_sided": 0.0042,
+      "bootstrap_p_two_sided": 0.0084,
+      "mcnemar_a_right_b_wrong": 55,
+      "mcnemar_a_wrong_b_right": 24,
+      "mcnemar_p_two_sided": 0.0006
+    },
+    "FinalCal_vs_5FoldBase320_06021": {
+      "macro_f1_new": 0.6647,
+      "macro_f1_ref": 0.6021,
+      "delta_macro_f1": 0.0626,
+      "bootstrap_ci95": [
+        0.0083,
+        0.1134
+      ],
+      "bootstrap_p_one_sided": 0.0128,
+      "bootstrap_p_two_sided": 0.0256,
+      "mcnemar_a_right_b_wrong": 35,
+      "mcnemar_a_wrong_b_right": 12,
+      "mcnemar_p_two_sided": 0.0011
+    },
+    "FinalCal_vs_EnsembleNoILRSL_06321": {
+      "macro_f1_new": 0.6647,
+      "macro_f1_ref": 0.6321,
+      "delta_macro_f1": 0.0327,
+      "bootstrap_ci95": [
+        -0.0006,
+        0.0639
+      ],
+      "bootstrap_p_one_sided": 0.0271,
+      "bootstrap_p_two_sided": 0.0542,
+      "mcnemar_a_right_b_wrong": 11,
+      "mcnemar_a_wrong_b_right": 3,
+      "mcnemar_p_two_sided": 0.0574
+    },
+    "ILRSL_vs_EnsembleNoILRSL_06321": {
+      "macro_f1_new": 0.6566,
+      "macro_f1_ref": 0.6321,
+      "delta_macro_f1": 0.0245,
+      "bootstrap_ci95": [
+        0.0058,
+        0.0465
+      ],
+      "bootstrap_p_one_sided": 0.0043,
+      "bootstrap_p_two_sided": 0.0086,
+      "mcnemar_a_right_b_wrong": 8,
+      "mcnemar_a_wrong_b_right": 2,
+      "mcnemar_p_two_sided": 0.1094
+    }
+  },
+  "fine9_oof_destination": [
+    {
+      "evasion_label": "Explicit",
+      "coarse_label": "Clear Reply",
+      "count": 1052,
+      "fine9_recall_pct": 78.6,
+      "fine9_f1": 0.584,
+      "single320_to_CR_pct": 55.4,
+      "single320_to_Amb_pct": 41.4,
+      "single320_to_CNR_pct": 3.1,
+      "ens_to_CR_pct": 53.8,
+      "ens_to_Amb_pct": 44.7,
+      "ens_to_CNR_pct": 1.5,
+      "ens_coarse_acc_pct": 53.8,
+      "single320_coarse_acc_pct": 55.4
+    },
+    {
+      "evasion_label": "Implicit",
+      "coarse_label": "Ambivalent Reply",
+      "count": 488,
+      "fine9_recall_pct": 20.3,
+      "fine9_f1": 0.2289,
+      "single320_to_CR_pct": 23.4,
+      "single320_to_Amb_pct": 72.3,
+      "single320_to_CNR_pct": 4.3,
+      "ens_to_CR_pct": 15.6,
+      "ens_to_Amb_pct": 80.7,
+      "ens_to_CNR_pct": 3.7,
+      "ens_coarse_acc_pct": 80.7,
+      "single320_coarse_acc_pct": 72.3
+    },
+    {
+      "evasion_label": "Dodging",
+      "coarse_label": "Ambivalent Reply",
+      "count": 706,
+      "fine9_recall_pct": 32.4,
+      "fine9_f1": 0.3682,
+      "single320_to_CR_pct": 16.9,
+      "single320_to_Amb_pct": 73.7,
+      "single320_to_CNR_pct": 9.5,
+      "ens_to_CR_pct": 10.9,
+      "ens_to_Amb_pct": 81.9,
+      "ens_to_CNR_pct": 7.2,
+      "ens_coarse_acc_pct": 81.9,
+      "single320_coarse_acc_pct": 73.7
+    },
+    {
+      "evasion_label": "General",
+      "coarse_label": "Ambivalent Reply",
+      "count": 386,
+      "fine9_recall_pct": 7.8,
+      "fine9_f1": 0.1235,
+      "single320_to_CR_pct": 23.8,
+      "single320_to_Amb_pct": 70.7,
+      "single320_to_CNR_pct": 5.4,
+      "ens_to_CR_pct": 14.5,
+      "ens_to_Amb_pct": 82.4,
+      "ens_to_CNR_pct": 3.1,
+      "ens_coarse_acc_pct": 82.4,
+      "single320_coarse_acc_pct": 70.7
+    },
+    {
+      "evasion_label": "Deflection",
+      "coarse_label": "Ambivalent Reply",
+      "count": 381,
+      "fine9_recall_pct": 15.2,
+      "fine9_f1": 0.1933,
+      "single320_to_CR_pct": 21.3,
+      "single320_to_Amb_pct": 73.2,
+      "single320_to_CNR_pct": 5.5,
+      "ens_to_CR_pct": 12.1,
+      "ens_to_Amb_pct": 84.8,
+      "ens_to_CNR_pct": 3.1,
+      "ens_coarse_acc_pct": 84.8,
+      "single320_coarse_acc_pct": 73.2
+    },
+    {
+      "evasion_label": "Partial/half-answer",
+      "coarse_label": "Ambivalent Reply",
+      "count": 79,
+      "fine9_recall_pct": 0.0,
+      "fine9_f1": 0.0,
+      "single320_to_CR_pct": 32.9,
+      "single320_to_Amb_pct": 59.5,
+      "single320_to_CNR_pct": 7.6,
+      "ens_to_CR_pct": 16.5,
+      "ens_to_Amb_pct": 77.2,
+      "ens_to_CNR_pct": 6.3,
+      "ens_coarse_acc_pct": 77.2,
+      "single320_coarse_acc_pct": 59.5
+    },
+    {
+      "evasion_label": "Declining to answer",
+      "coarse_label": "Clear Non-Reply",
+      "count": 145,
+      "fine9_recall_pct": 58.6,
+      "fine9_f1": 0.5136,
+      "single320_to_CR_pct": 4.8,
+      "single320_to_Amb_pct": 32.4,
+      "single320_to_CNR_pct": 62.8,
+      "ens_to_CR_pct": 4.1,
+      "ens_to_Amb_pct": 40.7,
+      "ens_to_CNR_pct": 55.2,
+      "ens_coarse_acc_pct": 55.2,
+      "single320_coarse_acc_pct": 62.8
+    },
+    {
+      "evasion_label": "Claims ignorance",
+      "coarse_label": "Clear Non-Reply",
+      "count": 119,
+      "fine9_recall_pct": 57.1,
+      "fine9_f1": 0.4964,
+      "single320_to_CR_pct": 13.4,
+      "single320_to_Amb_pct": 34.5,
+      "single320_to_CNR_pct": 52.1,
+      "ens_to_CR_pct": 5.0,
+      "ens_to_Amb_pct": 37.0,
+      "ens_to_CNR_pct": 58.0,
+      "ens_coarse_acc_pct": 58.0,
+      "single320_coarse_acc_pct": 52.1
+    },
+    {
+      "evasion_label": "Clarification",
+      "coarse_label": "Clear Non-Reply",
+      "count": 92,
+      "fine9_recall_pct": 63.0,
+      "fine9_f1": 0.627,
+      "single320_to_CR_pct": 7.6,
+      "single320_to_Amb_pct": 17.4,
+      "single320_to_CNR_pct": 75.0,
+      "ens_to_CR_pct": 4.3,
+      "ens_to_Amb_pct": 26.1,
+      "ens_to_CNR_pct": 69.6,
+      "ens_coarse_acc_pct": 69.6,
+      "single320_coarse_acc_pct": 75.0
+    }
+  ],
+  "rescued_by_ilrsl_count": 11,
+  "rescued_by_ilrsl_samples": [
+    {
+      "test_idx": 40,
+      "sample_id": "qevasion_test_00040",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Non-Reply",
+      "ilrsl_pred": "Ambivalent Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.1735,
+        0.413,
+        0.4135
+      ],
+      "ilrsl_probs": [
+        0.2212,
+        0.4088,
+        0.3701
+      ],
+      "final_probs": [
+        0.2389,
+        0.4414,
+        0.3197
+      ],
+      "question": "Potential impact on the President's viewpoint",
+      "answer_head": "I think he made it pretty clear the removal of Saddam—I don't know about this column, but I know his previous statements, he said getting rid of Saddam Hussein was the right decision. But I haven't talked to him about the column. If I had to ask everybody in my Government to respond to columns and news stories, that's all I'd be doing, is talking to people in my Government.I am absolutely convinced Secretary Gates kn",
+      "answer_words": 117
+    },
+    {
+      "test_idx": 43,
+      "sample_id": "qevasion_test_00043",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Non-Reply",
+      "ilrsl_pred": "Clear Non-Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.0663,
+        0.3902,
+        0.5435
+      ],
+      "ilrsl_probs": [
+        0.0803,
+        0.431,
+        0.4887
+      ],
+      "final_probs": [
+        0.089,
+        0.4777,
+        0.4333
+      ],
+      "question": "Other financial steps the President is prepared to take if the rate cut is deemed insufficient",
+      "answer_head": "Roger, I do not comment on the decisions made by the Fed. I will comment on Ben Bernanke; I think he's doing a fine job. The White House and the Congress are responsible for fiscal policy. The worst decision the Congress could make would be to raise taxes during this period. We don't need to raise taxes in order to fund budget priorities. We have submitted a budget that shows we can get to balance by 2012 without rai",
+      "answer_words": 105
+    },
+    {
+      "test_idx": 105,
+      "sample_id": "qevasion_test_00105",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Reply",
+      "ilrsl_pred": "Ambivalent Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.4892,
+        0.463,
+        0.0478
+      ],
+      "ilrsl_probs": [
+        0.4437,
+        0.495,
+        0.0613
+      ],
+      "final_probs": [
+        0.4492,
+        0.5011,
+        0.0496
+      ],
+      "question": "How close are we to a stock exchange crash, and what measures have you taken so that it does not affect the real economy?",
+      "answer_head": "Well, to answer the first question, there's the financial problem, which is quite delicate in several markets. What I can tell you in relation to the case of Mexico, fortunately, our financial system has been solid enough to resist these critical times. I know that many central banks in several parts of the world, the European Union, the Federal Reserve in the U.S., and other central banks, have applied considerable ",
+      "answer_words": 725
+    },
+    {
+      "test_idx": 123,
+      "sample_id": "qevasion_test_00123",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Non-Reply",
+      "ilrsl_pred": "Ambivalent Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.1067,
+        0.411,
+        0.4823
+      ],
+      "ilrsl_probs": [
+        0.1404,
+        0.4383,
+        0.4213
+      ],
+      "final_probs": [
+        0.1533,
+        0.4786,
+        0.3681
+      ],
+      "question": "Participants of the multinational force",
+      "answer_head": "In terms of the troops, that's what the meeting Monday is going to be about. And this is one of these issues that requires international consensus. People will put forth ideas, and we'll participate, in terms of trying to help develop a consensus about what the force ought to look like.In a general sense, though, the force needs to serve as a complement to a Lebanese force. See, that's the whole purpose of the force,",
+      "answer_words": 193
+    },
+    {
+      "test_idx": 169,
+      "sample_id": "qevasion_test_00169",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Reply",
+      "ilrsl_pred": "Ambivalent Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.5031,
+        0.4359,
+        0.061
+      ],
+      "ilrsl_probs": [
+        0.4438,
+        0.4763,
+        0.0799
+      ],
+      "final_probs": [
+        0.451,
+        0.484,
+        0.065
+      ],
+      "question": " Assessing the cooperation between the two Presidents: Have there been more pluses or minuses?",
+      "answer_head": "Okay, I will start answering. Has it become better, or has it become worse? We always want to have more of a good thing, and we shouldn't forget that the—as we say, the better is the worst enemy of the good.Let us remember the world on the brink of a nuclear disaster during the Caribbean crisis, and now let us look at the U.S.Russia relationship today. A crisis like the Cuban crisis would not be possible now; it woul",
+      "answer_words": 327
+    },
+    {
+      "test_idx": 172,
+      "sample_id": "qevasion_test_00172",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Non-Reply",
+      "ilrsl_pred": "Ambivalent Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.1033,
+        0.4118,
+        0.4849
+      ],
+      "ilrsl_probs": [
+        0.1336,
+        0.4428,
+        0.4236
+      ],
+      "final_probs": [
+        0.146,
+        0.4838,
+        0.3702
+      ],
+      "question": " Leadership of the multinational force",
+      "answer_head": "In terms of the troops, that's what the meeting Monday is going to be about. And this is one of these issues that requires international consensus. People will put forth ideas, and we'll participate, in terms of trying to help develop a consensus about what the force ought to look like.In a general sense, though, the force needs to serve as a complement to a Lebanese force. See, that's the whole purpose of the force,",
+      "answer_words": 193
+    },
+    {
+      "test_idx": 175,
+      "sample_id": "qevasion_test_00175",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Reply",
+      "ilrsl_pred": "Ambivalent Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.5059,
+        0.4433,
+        0.0509
+      ],
+      "ilrsl_probs": [
+        0.4636,
+        0.4665,
+        0.0699
+      ],
+      "final_probs": [
+        0.4702,
+        0.4731,
+        0.0567
+      ],
+      "question": "Did you discuss what you could move on—in North Korea to move it forward?",
+      "answer_head": "We strategized on both issues. But this isn't the first time that we've talked together to—on how to solve problems. You might remember that Russia proposed a very interesting way forward for . It was the Putin Government that said to the ians, If you want a civilian nuclear power program, we will support you in that; however, we will provide the fuel, and we'll collect the spent fuel. I thought it was a very innovat",
+      "answer_words": 415
+    },
+    {
+      "test_idx": 179,
+      "sample_id": "qevasion_test_00179",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Non-Reply",
+      "ilrsl_pred": "Clear Non-Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.0738,
+        0.4029,
+        0.5234
+      ],
+      "ilrsl_probs": [
+        0.0902,
+        0.4448,
+        0.465
+      ],
+      "final_probs": [
+        0.0994,
+        0.4904,
+        0.4101
+      ],
+      "question": "Concern about criticism and questions related to the handling of a terrorist suspect",
+      "answer_head": "You know, you're trying to get me to prejudge the outcome of this inquiry. And let's wait and see what happens. Let's wait and see what the facts are. And look, we get criticized a lot for a variety of reasons. We're asking people to do hard things, for starters, which is intercept and find terrorists and to spread freedom. And there's isolationist tendencies in this world. People would rather stay at home. People wo",
+      "answer_words": 227
+    },
+    {
+      "test_idx": 181,
+      "sample_id": "qevasion_test_00181",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Non-Reply",
+      "ilrsl_pred": "Ambivalent Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.0856,
+        0.4216,
+        0.4928
+      ],
+      "ilrsl_probs": [
+        0.1084,
+        0.4502,
+        0.4414
+      ],
+      "final_probs": [
+        0.1189,
+        0.4938,
+        0.3873
+      ],
+      "question": "Whether Hizballah's agreement should be a precondition for setting up the force",
+      "answer_head": "In terms of the troops, that's what the meeting Monday is going to be about. And this is one of these issues that requires international consensus. People will put forth ideas, and we'll participate, in terms of trying to help develop a consensus about what the force ought to look like.In a general sense, though, the force needs to serve as a complement to a Lebanese force. See, that's the whole purpose of the force,",
+      "answer_words": 193
+    },
+    {
+      "test_idx": 286,
+      "sample_id": "qevasion_test_00286",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Non-Reply",
+      "ilrsl_pred": "Clear Non-Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.0851,
+        0.4115,
+        0.5034
+      ],
+      "ilrsl_probs": [
+        0.1108,
+        0.4396,
+        0.4496
+      ],
+      "final_probs": [
+        0.1217,
+        0.483,
+        0.3952
+      ],
+      "question": "Whether the resolution should include a call for an immediate ceasefire",
+      "answer_head": "In terms of the troops, that's what the meeting Monday is going to be about. And this is one of these issues that requires international consensus. People will put forth ideas, and we'll participate, in terms of trying to help develop a consensus about what the force ought to look like.In a general sense, though, the force needs to serve as a complement to a Lebanese force. See, that's the whole purpose of the force,",
+      "answer_words": 193
+    },
+    {
+      "test_idx": 304,
+      "sample_id": "qevasion_test_00304",
+      "gold": "Ambivalent Reply",
+      "ens_pred": "Clear Reply",
+      "ilrsl_pred": "Ambivalent Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "ens_probs": [
+        0.4814,
+        0.4744,
+        0.0442
+      ],
+      "ilrsl_probs": [
+        0.4427,
+        0.498,
+        0.0594
+      ],
+      "final_probs": [
+        0.448,
+        0.5039,
+        0.0481
+      ],
+      "question": "Request for the speaker's understanding and response to the frustration",
+      "answer_head": "Well, the people who should get really frustrated are the Israelis and the Lebanese. They ought to be the ones who are frustrated, because 1559 clearly laid a way forward for there to be a strong democracy in Lebanon, which will more likely yield the peace. And there is a level of frustration around the world with organizations that will take innocent life to achieve political objectives. And our job is to remind peo",
+      "answer_words": 528
+    }
+  ],
+  "remaining_error_count": 82,
+  "remaining_errors_by_direction": {
+    "Ambivalent Reply -> Clear Reply": 30,
+    "Clear Non-Reply -> Ambivalent Reply": 8,
+    "Clear Reply -> Ambivalent Reply": 33,
+    "Clear Reply -> Clear Non-Reply": 2,
+    "Ambivalent Reply -> Clear Non-Reply": 9
+  },
+  "top_remaining_errors": [
+    {
+      "test_idx": 281,
+      "sample_id": "qevasion_test_00281",
+      "gold": "Ambivalent Reply",
+      "final_pred": "Clear Reply",
+      "voted_evasion": "",
+      "conf": 0.7831,
+      "final_probs": [
+        0.7831,
+        0.1616,
+        0.0552
+      ],
+      "question": " Did she go already?",
+      "answer_head": "Oh, she already has—[inaudible].",
+      "answer_words": 4
+    },
+    {
+      "test_idx": 32,
+      "sample_id": "qevasion_test_00032",
+      "gold": "Clear Non-Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.7764,
+      "final_probs": [
+        0.1345,
+        0.7764,
+        0.0891
+      ],
+      "question": "Why would you agree with Senator McCain or Senator Obama?",
+      "answer_head": "No, I appreciate you trying to drag me in the '08 race. And this is the first attempt to do so, and I can understand why you would want to do that.I will tell you that, first of all, the American people have got to understand that here in the White House, we are concerned about high gasoline prices. We're concerned about high food prices. We're concerned about people staying in their homes. And we're concerned about ",
+      "answer_words": 128
+    },
+    {
+      "test_idx": 188,
+      "sample_id": "qevasion_test_00188",
+      "gold": "Clear Non-Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.7665,
+      "final_probs": [
+        0.1338,
+        0.7665,
+        0.0997
+      ],
+      "question": " Why would this be a good idea or not?",
+      "answer_head": "No, I appreciate you trying to drag me in the '08 race. And this is the first attempt to do so, and I can understand why you would want to do that.I will tell you that, first of all, the American people have got to understand that here in the White House, we are concerned about high gasoline prices. We're concerned about high food prices. We're concerned about people staying in their homes. And we're concerned about ",
+      "answer_words": 128
+    },
+    {
+      "test_idx": 4,
+      "sample_id": "qevasion_test_00004",
+      "gold": "Ambivalent Reply",
+      "final_pred": "Clear Reply",
+      "voted_evasion": "",
+      "conf": 0.7474,
+      "final_probs": [
+        0.7474,
+        0.2107,
+        0.042
+      ],
+      "question": "Updating the figure of Iraqi deaths",
+      "answer_head": "No, I don't consider it a credible report; neither does General Casey and neither do Iraqi officials. I do know that a lot of innocent people have died, and that troubles me, and it grieves me. And I applaud the Iraqis for their courage in the face of violence. I am amazed that this is a society which so wants to be free that they're willing to—that there's a level of violence that they tolerate. And it's now time fo",
+      "answer_words": 140
+    },
+    {
+      "test_idx": 140,
+      "sample_id": "qevasion_test_00140",
+      "gold": "Ambivalent Reply",
+      "final_pred": "Clear Reply",
+      "voted_evasion": "",
+      "conf": 0.7287,
+      "final_probs": [
+        0.7287,
+        0.2317,
+        0.0397
+      ],
+      "question": "Are you willing to speak to President Asad to end the crisis in Lebanon?",
+      "answer_head": "No, it wasn't coordinated with me, and my patience ran out on President Asad a long time ago. And the reason why is, is because he houses Hamas; he facilitates Hizballah; suiciders go from his country into Iraq; and he destabilizes Lebanon. And so if he's listening, he doesn't need a phone call. He knows exactly what my position is.We are—our view on Lebanon—first of all, it's very important that Lebanon—Lebanon's de",
+      "answer_words": 258
+    },
+    {
+      "test_idx": 36,
+      "sample_id": "qevasion_test_00036",
+      "gold": "Clear Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.7192,
+      "final_probs": [
+        0.1483,
+        0.7192,
+        0.1325
+      ],
+      "question": "Is it no longer important to track him down?",
+      "answer_head": "It's just an incorrect story. I mean, we got a lot of assets looking for . So whatever you want to read in that story, it's just not true, period.",
+      "answer_words": 30
+    },
+    {
+      "test_idx": 97,
+      "sample_id": "qevasion_test_00097",
+      "gold": "Clear Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.7095,
+      "final_probs": [
+        0.2078,
+        0.7095,
+        0.0827
+      ],
+      "question": "Mr. President, your joint statement on missile defense is still far short of a deal for Russian support or even acquiescence on this project. Isn't this just a matter of kicking the can down the road, in the twilight of both of your terms, to a new U.S. admini",
+      "answer_head": "I think I just explained how far we have come on this issue. This is a concept that I talked to Vladimir about a while ago, and we have come a long way. Read the document, and read what it says. It clearly talks about a strategic relationship. It talks about the need for transparency and confidence-building measures. It is a really good opportunity to put a framework in place for our nations to work together.Now, you",
+      "answer_words": 515
+    },
+    {
+      "test_idx": 212,
+      "sample_id": "qevasion_test_00212",
+      "gold": "Ambivalent Reply",
+      "final_pred": "Clear Reply",
+      "voted_evasion": "",
+      "conf": 0.704,
+      "final_probs": [
+        0.704,
+        0.2212,
+        0.0748
+      ],
+      "question": "Will it happen in the next months?",
+      "answer_head": "Sometime next year, I would say.",
+      "answer_words": 6
+    },
+    {
+      "test_idx": 89,
+      "sample_id": "qevasion_test_00089",
+      "gold": "Clear Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.6924,
+      "final_probs": [
+        0.25,
+        0.6924,
+        0.0575
+      ],
+      "question": "Blame for a government shutdown",
+      "answer_head": "Well, ultimately, Congress makes the decisions about whether or not we spend money and whether or not we keep this Government open. And if the Republicans in Congress have made a decision that they want to shut down the Government in order to get their way, then they have the votes at least in the House of Representatives, probably, to do that.I think that would be a mistake. I think it would be profoundly damaging t",
+      "answer_words": 595
+    },
+    {
+      "test_idx": 30,
+      "sample_id": "qevasion_test_00030",
+      "gold": "Clear Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.6862,
+      "final_probs": [
+        0.2355,
+        0.6862,
+        0.0783
+      ],
+      "question": " New Policy on Intercepting North Korean Ships",
+      "answer_head": "Well, this is not simply a U.S. policy; this is a international policy. This was part of what the Security Council resolution calls for, is the interdiction of arms shipments. How that's going to be implemented, how we approach cooperation between various countries to enforce this, is something that the United States, South Korea, China, Russia, all relevant actors--Japan--all relevant actors will be discussing in th",
+      "answer_words": 246
+    },
+    {
+      "test_idx": 135,
+      "sample_id": "qevasion_test_00135",
+      "gold": "Ambivalent Reply",
+      "final_pred": "Clear Reply",
+      "voted_evasion": "",
+      "conf": 0.6814,
+      "final_probs": [
+        0.6814,
+        0.2629,
+        0.0557
+      ],
+      "question": "What is the President's level of concern about protectionism in general?",
+      "answer_head": "My reaction is, is that we have a reform process in place that will be able to deal with this issue. In other words, we're going to take a good look at it as to whether or not it has any national security implications involved in the transaction. And I'm comfortable that the process will go forward.John, I'm also—I am concerned about protectionism. I'm concerned about it because if the United States loses its confide",
+      "answer_words": 507
+    },
+    {
+      "test_idx": 221,
+      "sample_id": "qevasion_test_00221",
+      "gold": "Clear Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.6776,
+      "final_probs": [
+        0.2671,
+        0.6776,
+        0.0552
+      ],
+      "question": " President Putin, what would it take for you to be convinced that such a system would not be a threat to Russian security?",
+      "answer_head": "I think I just explained how far we have come on this issue. This is a concept that I talked to Vladimir about a while ago, and we have come a long way. Read the document, and read what it says. It clearly talks about a strategic relationship. It talks about the need for transparency and confidence-building measures. It is a really good opportunity to put a framework in place for our nations to work together.Now, you",
+      "answer_words": 515
+    },
+    {
+      "test_idx": 277,
+      "sample_id": "qevasion_test_00277",
+      "gold": "Clear Non-Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.6734,
+      "final_probs": [
+        0.1767,
+        0.6734,
+        0.1499
+      ],
+      "question": "Are you prepared to pass on the fate of the war to the next President?",
+      "answer_head": "David Petraeus, the general on the ground, will be bringing his recommendations back to the Congress on or about September the 15th. And I think it's going to be very important for all of us to wait for him to report. And the reason it's important is, is that I believe that the decisions on the way forward in Iraq must be made with a military recommendation as an integral part of it. And therefore, I don't want to pr",
+      "answer_words": 598
+    },
+    {
+      "test_idx": 209,
+      "sample_id": "qevasion_test_00209",
+      "gold": "Ambivalent Reply",
+      "final_pred": "Clear Reply",
+      "voted_evasion": "",
+      "conf": 0.6694,
+      "final_probs": [
+        0.6694,
+        0.273,
+        0.0576
+      ],
+      "question": "Will the U.N. Security Council move quickly on sanctions if Iran does not stop or suspend its enrichment program?",
+      "answer_head": "I certainly hope so. In order for the U.N. to be effective, there must be consequences if people thumb their nose at the United Nations Security Council. And we will work with people in the Security Council to achieve that objective, and the objective is that there's got to be a consequence for them basically ignoring what the Security Council has suggested through resolution.",
+      "answer_words": 64
+    },
+    {
+      "test_idx": 307,
+      "sample_id": "qevasion_test_00307",
+      "gold": "Clear Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.6674,
+      "final_probs": [
+        0.2242,
+        0.6674,
+        0.1084
+      ],
+      "question": "Why shouldn't Americans see the U.S. policy regarding North Korea as a failed one?",
+      "answer_head": "Because it takes time to get things done.",
+      "answer_words": 8
+    },
+    {
+      "test_idx": 273,
+      "sample_id": "qevasion_test_00273",
+      "gold": "Ambivalent Reply",
+      "final_pred": "Clear Reply",
+      "voted_evasion": "",
+      "conf": 0.6657,
+      "final_probs": [
+        0.6657,
+        0.2985,
+        0.0358
+      ],
+      "question": "Is it fair for people to ask questions about your commitment to accountability?",
+      "answer_head": "I would hope people would say that I am deliberate in my decisionmaking; I think about all aspects of the decisions I make; and I'm a fair person.And the—back to Iraq, no question, they haven't made as much progress as I would have hoped. But I also recognize how difficult the task is. And I repeat to you: The fundamental question is, does it matter whether or not there is a self-governing entity that's an ally in th",
+      "answer_words": 580
+    },
+    {
+      "test_idx": 52,
+      "sample_id": "qevasion_test_00052",
+      "gold": "Ambivalent Reply",
+      "final_pred": "Clear Reply",
+      "voted_evasion": "",
+      "conf": 0.6527,
+      "final_probs": [
+        0.6527,
+        0.3016,
+        0.0457
+      ],
+      "question": "Can you continue to sustain the kind of level of spending that you've invested in, in Iraq?",
+      "answer_head": "I would certainly hope so, because when you say, sustain the level of spending, you're mainly talking about making sure our troops have what it takes to do the job we've asked them to do. I know there's a lot of Members who don't agree with the decisions I've made. I would certainly hope they would agree, however, that once someone is in combat or in harm's way, that they get the full support of the Federal Governmen",
+      "answer_words": 102
+    },
+    {
+      "test_idx": 113,
+      "sample_id": "qevasion_test_00113",
+      "gold": "Clear Reply",
+      "final_pred": "Ambivalent Reply",
+      "voted_evasion": "",
+      "conf": 0.6431,
+      "final_probs": [
+        0.2573,
+        0.6431,
+        0.0995
+      ],
+      "question": "Even after hearing that one of the major conclusions of the National Intelligence Estimate in April was that the Iraq war has fueled terror growth around the world, why have you continued to say that the Iraq war has made this country safer?",
+      "answer_head": "Do you want to start? Go ahead, please. [] I, of course, read the key judgments on the NIE. I agree with their conclusion that because of our successes against the leadership of Al Qaida, the enemy is becoming more diffuse and independent. I'm not surprised the enemy is exploiting the situation in Iraq and using it as a propaganda tool to try to recruit more people to their murderous ways.Some people have guessed wha",
+      "answer_words": 686
+    },
+    {
+      "test_idx": 260,
+      "sample_id": "qevasion_test_00260",
+      "gold": "Clear Reply",
+      "final_pred": "Clear Non-Reply",
+      "voted_evasion": "",
+      "conf": 0.6289,
+      "final_probs": [
+        0.1235,
+        0.2476,
+        0.6289
+      ],
+      "question": "The question Q is asking if the person being addressed voted in the Texas primary.",
+      "answer_head": "I did, and I'm not telling you who. [] Thank you.",
+      "answer_words": 11
+    },
+    {
+      "test_idx": 65,
+      "sample_id": "qevasion_test_00065",
+      "gold": "Ambivalent Reply",
+      "final_pred": "Clear Reply",
+      "voted_evasion": "",
+      "conf": 0.6257,
+      "final_probs": [
+        0.6257,
+        0.3327,
+        0.0416
+      ],
+      "question": "Mr. Harper, can you comment in French and English, please?",
+      "answer_head": "Thank you. We are responding to congressional law. And I—let me reinterpret your—is your question, is there flexibility in the law, basically? Yes, I think that if Congress decides there needs to be flexibility, there will flexibility. Interestingly enough, the Senate passed—made its intention clear to extend deadlines. That hasn't happened in the House yet. And so we are operating in the executive branch under the i",
+      "answer_words": 732
+    }
+  ],
+  "final_calibrated_diagnostics": {
+    "length_buckets": {
+      "short_le_150w": {
+        "count": 93,
+        "accuracy": 0.6774,
+        "macro_f1": 0.6684
+      },
+      "mid_151_350w": {
+        "count": 94,
+        "accuracy": 0.766,
+        "macro_f1": 0.6791
+      },
+      "long_gt_350w": {
+        "count": 121,
+        "accuracy": 0.7521,
+        "macro_f1": 0.4617
+      }
+    },
+    "url_overlap_stress_test": {
+      "url_overlap_seen": {
+        "count": 118,
+        "accuracy": 0.6949,
+        "macro_f1": 0.5855
+      },
+      "url_unseen_new": {
+        "count": 190,
+        "accuracy": 0.7579,
+        "macro_f1": 0.7051
+      }
+    },
+    "confidence_calibration": {
+      "correct_mean_conf": 0.6258,
+      "error_mean_conf": 0.5725,
+      "total_errors": 82,
+      "high_conf_ge_080_errors": 0,
+      "high_conf_error_ratio": 0.0
+    }
+  },
+  "strict_quantile_30pct_ablation": {
+    "hard_count": 92,
+    "hard_ratio": 0.2987,
+    "test_acc": 0.7078,
+    "test_macro_f1": 0.634,
+    "plus_oof_cal_acc": 0.7175,
+    "plus_oof_cal_macro_f1": 0.6441
+  },
+  "duplicate_qa_pair_analysis": {
+    "duplicate_groups": 76,
+    "fine_label_conflict_groups": 40,
+    "within_same_coarse_fine_conflict_groups": 24,
+    "within_same_coarse_absorption_ratio": 0.6,
+    "coarse_label_conflict_groups": 16
+  },
+  "url_grouping_leakage_5fold_tfidf_check": {
+    "random_stratified_5fold_oof": {
+      "accuracy": 0.5821,
+      "macro_f1": 0.5388,
+      "cnr_f1": 0.4876
+    },
+    "url_grouped_5fold_oof": {
+      "accuracy": 0.5769,
+      "macro_f1": 0.4973,
+      "cnr_f1": 0.4006
+    },
+    "macro_f1_leakage_inflation": 0.0415,
+    "cnr_f1_leakage_inflation": 0.087
+  },
+  "sparse_ensemble_9to3_rollup_ablation": {
+    "hard_argmax_9to3": {
+      "oof_macro_f1": 0.5934,
+      "test_acc": 0.5097,
+      "test_macro_f1": 0.5093,
+      "test_amb_f1": 0.5085
+    },
+    "soft_matrix_rollup_p9M": {
+      "oof_macro_f1": 0.6553,
+      "test_acc": 0.7175,
+      "test_macro_f1": 0.6236,
+      "test_amb_f1": 0.8029
+    },
+    "direct_coarse_head3_only": {
+      "oof_macro_f1": 0.6584,
+      "test_acc": 0.6948,
+      "test_macro_f1": 0.6302,
+      "test_amb_f1": 0.7676
+    },
+    "dual_head_coupled_blend": {
+      "oof_macro_f1": 0.6645,
+      "test_acc": 0.7078,
+      "test_macro_f1": 0.6321,
+      "test_amb_f1": 0.7861
+    }
+  },
+  "ilrsl_applied_config_oof_check": {
+    "note": "OOF grid found no config better than no-rerank for these models; code fell back to preset cfg (beta=0.5, tau=0.15, alpha=0.2, u_thresh=0.30) and applied it to test. OOF below recomputed under that preset cfg.",
+    "preset_cfg": {
+      "beta": 0.5,
+      "tau": 0.15,
+      "alpha": 0.2,
+      "u_thresh": 0.3
+    },
+    "ensemble_ilrsl_oof_macro_f1": 0.6573,
+    "ensemble_ilrsl_plus_cal_oof_macro_f1": 0.6559,
+    "deberta_v3_base_ilrsl_oof_macro_f1": 0.6287,
+    "deberta_v3_large_ilrsl_oof_macro_f1": 0.6561,
+    "roberta_large_and_electra_large": "OOF-selected configs with beta=0.0"
+  },
+  "strict_oof_system_ensemble_plus_cal": {
+    "oof_macro_f1": 0.6652,
+    "test_acc": 0.7175,
+    "test_macro_p": 0.626,
+    "test_macro_r": 0.6523,
+    "test_macro_f1": 0.6373,
+    "test_f1_cr": 0.5677,
+    "test_f1_amb": 0.7951,
+    "test_f1_cnr": 0.549,
+    "vs_lab_05756": {
+      "delta_pt": 6.17,
+      "bootstrap_ci95": [
+        -0.0074,
+        0.1284
+      ],
+      "bootstrap_p_two_sided": 0.0772,
+      "mcnemar": [
+        53,
+        27
+      ],
+      "mcnemar_p": 0.0049
+    }
+  },
+  "url_slice_baselines": {
+    "lab_single_seen_unseen_macro_f1": [
+      0.4801,
+      0.6288
+    ],
+    "fold5_base320_seen_unseen_macro_f1": [
+      0.5415,
+      0.6305
+    ],
+    "final_seen_unseen_macro_f1": [
+      0.5855,
+      0.7051
+    ],
+    "seen_class_counts_cr_amb_cnr": [
+      28,
+      81,
+      9
+    ],
+    "unseen_class_counts_cr_amb_cnr": [
+      51,
+      125,
+      14
+    ]
+  },
+  "final_confidence_stats": {
+    "preds_conf_ge_080": 7,
+    "mean_max_prob": 0.6116,
+    "accuracy": 0.7338,
+    "ece_10bins": 0.1246
+  }
+}

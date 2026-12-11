@@ -1,0 +1,55 @@
+{
+  "accuracy": 0.7273,
+  "macro_precision": 0.6395,
+  "macro_recall": 0.6829,
+  "macro_f1": 0.6566,
+  "per_class": {
+    "Clear Reply": {
+      "label_id": 0,
+      "support": 79,
+      "precision": 0.5946,
+      "recall": 0.557,
+      "f1": 0.5752
+    },
+    "Ambivalent Reply": {
+      "label_id": 1,
+      "support": 206,
+      "precision": 0.8079,
+      "recall": 0.7961,
+      "f1": 0.802
+    },
+    "Clear Non-Reply": {
+      "label_id": 2,
+      "support": 23,
+      "precision": 0.5161,
+      "recall": 0.6957,
+      "f1": 0.5926
+    }
+  },
+  "confusion_matrix": [
+    [
+      44,
+      32,
+      3
+    ],
+    [
+      30,
+      164,
+      12
+    ],
+    [
+      0,
+      7,
+      16
+    ]
+  ],
+  "meta": {
+    "champion_name": "Ensemble(WeightedBlend)+I-LRSL",
+    "backbones": [
+      "deberta_v3_base_hier512",
+      "roberta_large_hier512",
+      "electra_large_hier512",
+      "deberta_v3_large_hier512"
+    ]
+  }
+}

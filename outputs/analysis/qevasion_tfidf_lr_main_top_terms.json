@@ -1,0 +1,188 @@
+{
+  "Clear Reply": [
+    {
+      "term": "yes",
+      "weight": 2.9617
+    },
+    {
+      "term": "sep no",
+      "weight": 2.8198
+    },
+    {
+      "term": "sep yes",
+      "weight": 1.807
+    },
+    {
+      "term": "no",
+      "weight": 1.5212
+    },
+    {
+      "term": "sep sure",
+      "weight": 1.2951
+    },
+    {
+      "term": "no not",
+      "weight": 1.0862
+    },
+    {
+      "term": "sep go",
+      "weight": 0.7524
+    },
+    {
+      "term": "absolutely",
+      "weight": 0.7456
+    },
+    {
+      "term": "we",
+      "weight": 0.7232
+    },
+    {
+      "term": "than",
+      "weight": 0.7227
+    },
+    {
+      "term": "so",
+      "weight": 0.7197
+    },
+    {
+      "term": "follow up",
+      "weight": 0.7016
+    },
+    {
+      "term": "more",
+      "weight": 0.6825
+    },
+    {
+      "term": "no no",
+      "weight": 0.6708
+    },
+    {
+      "term": "sep absolutely",
+      "weight": 0.6603
+    }
+  ],
+  "Ambivalent Reply": [
+    {
+      "term": "believe",
+      "weight": 0.8074
+    },
+    {
+      "term": "called",
+      "weight": 0.7863
+    },
+    {
+      "term": "and",
+      "weight": 0.7516
+    },
+    {
+      "term": "call",
+      "weight": 0.7446
+    },
+    {
+      "term": "of all",
+      "weight": 0.699
+    },
+    {
+      "term": "do you",
+      "weight": 0.684
+    },
+    {
+      "term": "this",
+      "weight": 0.678
+    },
+    {
+      "term": "great",
+      "weight": 0.6672
+    },
+    {
+      "term": "political",
+      "weight": 0.665
+    },
+    {
+      "term": "if you",
+      "weight": 0.6408
+    },
+    {
+      "term": "sep okay",
+      "weight": 0.6394
+    },
+    {
+      "term": "yes please",
+      "weight": 0.6382
+    },
+    {
+      "term": "of that",
+      "weight": 0.6355
+    },
+    {
+      "term": "sir",
+      "weight": 0.6217
+    },
+    {
+      "term": "country",
+      "weight": 0.6158
+    }
+  ],
+  "Clear Non-Reply": [
+    {
+      "term": "don know",
+      "weight": 2.5588
+    },
+    {
+      "term": "sep don",
+      "weight": 1.8344
+    },
+    {
+      "term": "don",
+      "weight": 1.8329
+    },
+    {
+      "term": "question",
+      "weight": 1.4833
+    },
+    {
+      "term": "you",
+      "weight": 1.2522
+    },
+    {
+      "term": "hear",
+      "weight": 1.1943
+    },
+    {
+      "term": "what",
+      "weight": 1.1921
+    },
+    {
+      "term": "not be",
+      "weight": 1.1799
+    },
+    {
+      "term": "transcript",
+      "weight": 1.122
+    },
+    {
+      "term": "sep",
+      "weight": 1.1114
+    },
+    {
+      "term": "questions",
+      "weight": 1.1081
+    },
+    {
+      "term": "to comment",
+      "weight": 1.0983
+    },
+    {
+      "term": "know",
+      "weight": 1.0851
+    },
+    {
+      "term": "talk about",
+      "weight": 1.0821
+    },
+    {
+      "term": "sep can",
+      "weight": 1.0711
+    }
+  ]
+}

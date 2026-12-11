@@ -1,0 +1,40 @@
+{
+  "accuracy": 0.5184,
+  "macro_precision": 0.6324,
+  "macro_recall": 0.5233,
+  "macro_f1": 0.3971,
+  "per_class": {
+    "Contains Answer": {
+      "label_id": 0,
+      "support": 2702,
+      "precision": 0.5068,
+      "recall": 0.9774,
+      "f1": 0.6675
+    },
+    "No Answer": {
+      "label_id": 1,
+      "support": 2761,
+      "precision": 0.7579,
+      "recall": 0.0692,
+      "f1": 0.1268
+    }
+  },
+  "confusion_matrix": [
+    [
+      2641,
+      61
+    ],
+    [
+      2570,
+      191
+    ]
+  ],
+  "meta": {
+    "model_type": "Zero-Shot Direct Transfer (QEvasion -> QNLI)",
+    "source_checkpoint": "outputs/checkpoints/qevasion_deberta_improved",
+    "projection_rule": "Compare P(Clear Reply) vs P(Clear Non-Reply)",
+    "alt_strict_projection_accuracy": 0.7216,
+    "alt_strict_projection_macro_f1": 0.7107,
+    "elapsed_sec": 64.64
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "accuracy": 0.8876,
+  "macro_precision": 0.8883,
+  "macro_recall": 0.8878,
+  "macro_f1": 0.8876,
+  "per_class": {
+    "Contains Answer": {
+      "label_id": 0,
+      "support": 2702,
+      "precision": 0.8692,
+      "recall": 0.9097,
+      "f1": 0.889
+    },
+    "No Answer": {
+      "label_id": 1,
+      "support": 2761,
+      "precision": 0.9074,
+      "recall": 0.866,
+      "f1": 0.8862
+    }
+  },
+  "confusion_matrix": [
+    [
+      2458,
+      244
+    ],
+    [
+      370,
+      2391
+    ]
+  ],
+  "meta": {
+    "model_type": "Transformer Fine-Tuning (improved)",
+    "backbone": "microsoft/deberta-v3-base",
+    "task_name": "qnli",
+    "mode": "improved",
+    "head_tail_truncation": true,
+    "max_length": 128,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "planned_epochs": 2,
+    "best_epoch": 2,
+    "best_val_macro_f1": 0.8755,
+    "class_weights": null,
+    "label_smoothing": 0.05,
+    "train_ratio": 0.3,
+    "seed": 42,
+    "elapsed_sec": 195.0,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.522,
+        "val_accuracy": 0.8289,
+        "val_macro_f1": 0.827
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.2484,
+        "val_accuracy": 0.8756,
+        "val_macro_f1": 0.8755
+      }
+    ]
+  }
+}

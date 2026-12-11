@@ -1,0 +1,33 @@
+# 跨场景迁移任务配置：GLUE QNLI (英文问答蕴含匹配)
+task_name: "qnli"
+display_name: "GLUE-QNLI (英文问答答案蕴含检测)"
+dataset_name: "nyu-mll/glue"
+dataset_config: "qnli"
+
+# QNLI 官方 test 集未公开标签，学界标准做法使用 validation 作为测试集
+train_split: "train"
+test_split: "validation"
+
+# 统一数据适配器字段映射（仅修改此配置，下游训练/评估代码零修改复用）
+text_a_column: "question"
+text_b_column: "sentence"
+label_column: "label"
+group_column: null  # QNLI 无采访来源分组字段，退化为分层随机划分
+
+extra_columns:
+  - "idx"
+
+# QNLI 原始标签：0 = entailment (包含答案), 1 = not_entailment (不包含答案)
+label_mapping:
+  0: 0
+  1: 1
+
+id2label:
+  0: "Contains Answer"
+  1: "No Answer"
+
+# 迁移训练抽样规模（设为 null 则使用全量 104,743 条；12000 条兼顾精度与 T4 训练速度）
+train_sample_size: 12000
+val_ratio: 0.15
+group_split_val: false
+default_seed: 42

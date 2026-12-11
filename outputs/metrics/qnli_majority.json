@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.4946,
+  "macro_precision": 0.2473,
+  "macro_recall": 0.5,
+  "macro_f1": 0.3309,
+  "per_class": {
+    "Contains Answer": {
+      "label_id": 0,
+      "support": 2702,
+      "precision": 0.4946,
+      "recall": 1.0,
+      "f1": 0.6618
+    },
+    "No Answer": {
+      "label_id": 1,
+      "support": 2761,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2702,
+      0
+    ],
+    [
+      2761,
+      0
+    ]
+  ],
+  "meta": {
+    "model_type": "QNLI Majority Baseline",
+    "seed": 42
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "accuracy": 0.5783,
+  "macro_precision": 0.5787,
+  "macro_recall": 0.5776,
+  "macro_f1": 0.5766,
+  "per_class": {
+    "Contains Answer": {
+      "label_id": 0,
+      "support": 2702,
+      "precision": 0.5824,
+      "recall": 0.5207,
+      "f1": 0.5498
+    },
+    "No Answer": {
+      "label_id": 1,
+      "support": 2761,
+      "precision": 0.575,
+      "recall": 0.6346,
+      "f1": 0.6033
+    }
+  },
+  "confusion_matrix": [
+    [
+      1407,
+      1295
+    ],
+    [
+      1009,
+      1752
+    ]
+  ],
+  "meta": {
+    "model_type": "TF-IDF + LogisticRegression",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "class_weight": "balanced",
+    "input_mode": "qa",
+    "vocab_size": 30000,
+    "max_features": 30000,
+    "seed": 42,
+    "elapsed_sec": 4.16
+  }
+}

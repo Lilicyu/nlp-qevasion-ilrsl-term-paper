@@ -1,0 +1,44 @@
+# 主任务配置：政治访谈问答回避检测 (QEvasion)
+task_name: "qevasion"
+display_name: "QEvasion (政治对话问答回避检测)"
+dataset_name: "ailsntua/QEvasion"
+dataset_config: null
+
+# 官方划分名称
+train_split: "train"
+test_split: "test"
+
+# 统一数据适配器字段映射：将原始列映射到标准的 text_a / text_b / label / group
+text_a_column: "question"
+text_b_column: "interview_answer"
+label_column: "clarity_label"
+group_column: "url"  # 测试集 president 字段官方缺失，使用采访 url 作为同源分组依据
+
+# 需要保留用于 EDA 与误差分析的附加元数据列
+extra_columns:
+  - "evasion_label"
+  - "president"
+  - "title"
+  - "date"
+  - "url"
+  - "annotator1"
+  - "annotator2"
+  - "annotator3"
+
+# 原始标签值 -> 数字类别 ID 映射（兼容 Ambivalent 与 Ambivalent Reply 两种写法）
+label_mapping:
+  "Clear Reply": 0
+  "Ambivalent": 1
+  "Ambivalent Reply": 1
+  "Clear Non-Reply": 2
+
+# 标准化类别显示名称
+id2label:
+  0: "Clear Reply"
+  1: "Ambivalent Reply"
+  2: "Clear Non-Reply"
+
+# 验证集划分设置（用于模型早停与超参选择，避免偷看测试集）
+val_ratio: 0.15
+group_split_val: true  # 按采访 url 分组切分验证集，防止同源采访泄漏
+default_seed: 42

@@ -1,0 +1,100 @@
+{
+  "accuracy": 0.6234,
+  "macro_precision": 0.5399,
+  "macro_recall": 0.608,
+  "macro_f1": 0.5613,
+  "per_class": {
+    "Clear Reply": {
+      "label_id": 0,
+      "support": 79,
+      "precision": 0.4327,
+      "recall": 0.5696,
+      "f1": 0.4918
+    },
+    "Ambivalent Reply": {
+      "label_id": 1,
+      "support": 206,
+      "precision": 0.787,
+      "recall": 0.6456,
+      "f1": 0.7093
+    },
+    "Clear Non-Reply": {
+      "label_id": 2,
+      "support": 23,
+      "precision": 0.4,
+      "recall": 0.6087,
+      "f1": 0.4828
+    }
+  },
+  "confusion_matrix": [
+    [
+      45,
+      28,
+      6
+    ],
+    [
+      58,
+      133,
+      15
+    ],
+    [
+      1,
+      8,
+      14
+    ]
+  ],
+  "meta": {
+    "model_type": "Transformer Fine-Tuning (improved)",
+    "backbone": "microsoft/deberta-v3-base",
+    "task_name": "qevasion",
+    "mode": "improved",
+    "head_tail_truncation": true,
+    "max_length": 320,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "planned_epochs": 5,
+    "best_epoch": 5,
+    "best_val_macro_f1": 0.6417,
+    "class_weights": [
+      0.821,
+      0.531,
+      1.648
+    ],
+    "label_smoothing": 0.05,
+    "train_ratio": 1.0,
+    "seed": 2024,
+    "elapsed_sec": 1335.69,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.0595,
+        "val_accuracy": 0.5648,
+        "val_macro_f1": 0.3912
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.9371,
+        "val_accuracy": 0.6704,
+        "val_macro_f1": 0.6205
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.8121,
+        "val_accuracy": 0.6336,
+        "val_macro_f1": 0.6221
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.6869,
+        "val_accuracy": 0.6272,
+        "val_macro_f1": 0.625
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.6167,
+        "val_accuracy": 0.6608,
+        "val_macro_f1": 0.6417
+      }
+    ]
+  }
+}

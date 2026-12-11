@@ -1,0 +1,140 @@
+{
+  "qevasion_meta": {
+    "task_name": "qevasion",
+    "display_name": "QEvasion (政治对话问答回避检测)",
+    "dataset_name": "ailsntua/QEvasion",
+    "dataset_config": null,
+    "loaded_at": "2026-12-05 17:28:35",
+    "seed": 42,
+    "train_ratio": 1.0,
+    "raw_train_size": 3448,
+    "used_full_train_size": 3448,
+    "train_size": 2940,
+    "val_size": 508,
+    "test_size": 308,
+    "num_labels": 3,
+    "id2label": {
+      "0": "Clear Reply",
+      "1": "Ambivalent Reply",
+      "2": "Clear Non-Reply"
+    }
+  },
+  "qnli_meta": {
+    "task_name": "qnli",
+    "display_name": "GLUE-QNLI (英文问答答案蕴含检测)",
+    "dataset_name": "nyu-mll/glue",
+    "dataset_config": "qnli",
+    "loaded_at": "2026-12-05 17:28:40",
+    "seed": 42,
+    "train_ratio": 1.0,
+    "raw_train_size": 104743,
+    "used_full_train_size": 12000,
+    "train_size": 10200,
+    "val_size": 1800,
+    "test_size": 5463,
+    "num_labels": 2,
+    "id2label": {
+      "0": "Contains Answer",
+      "1": "No Answer"
+    }
+  },
+  "table1": [
+    {
+      "split": "QEvasion-train (官方全量)",
+      "samples": 3448,
+      "missing_samples": 0,
+      "duplicate_pairs": 76,
+      "avg_q_words": 14.46,
+      "median_q_words": 12.0,
+      "avg_a_words": 293.57,
+      "median_a_words": 207.0,
+      "p95_a_words": 888.3,
+      "max_a_words": 2117,
+      "avg_q_chars": 84.3,
+      "avg_a_chars": 1663.3
+    },
+    {
+      "split": "QEvasion-test (官方测试)",
+      "samples": 308,
+      "missing_samples": 0,
+      "duplicate_pairs": 0,
+      "avg_q_words": 15.26,
+      "median_q_words": 14.0,
+      "avg_a_words": 326.31,
+      "median_a_words": 291.5,
+      "p95_a_words": 814.0,
+      "max_a_words": 1309,
+      "avg_q_chars": 88.4,
+      "avg_a_chars": 1856.3
+    },
+    {
+      "split": "QNLI-train (分层抽样自104743)",
+      "samples": 12000,
+      "missing_samples": 0,
+      "duplicate_pairs": 0,
+      "avg_q_words": 9.84,
+      "median_q_words": 9.0,
+      "avg_a_words": 26.47,
+      "median_a_words": 24.0,
+      "p95_a_words": 49.0,
+      "max_a_words": 337,
+      "avg_q_chars": 57.9,
+      "avg_a_chars": 165.3
+    },
+    {
+      "split": "QNLI-test (官方validation)",
+      "samples": 5463,
+      "missing_samples": 0,
+      "duplicate_pairs": 0,
+      "avg_q_words": 10.04,
+      "median_q_words": 10.0,
+      "avg_a_words": 27.59,
+      "median_a_words": 25.0,
+      "p95_a_words": 54.0,
+      "max_a_words": 153,
+      "avg_q_chars": 58.9,
+      "avg_a_chars": 171.2
+    }
+  ],
+  "qevasion_train_clarity_dist": {
+    "Ambivalent Reply": 2040,
+    "Clear Reply": 1052,
+    "Clear Non-Reply": 356
+  },
+  "qevasion_test_clarity_dist": {
+    "Ambivalent Reply": 206,
+    "Clear Reply": 79,
+    "Clear Non-Reply": 23
+  },
+  "qevasion_train_evasion_dist": {
+    "Explicit": 1052,
+    "Dodging": 706,
+    "Implicit": 488,
+    "General": 386,
+    "Deflection": 381,
+    "Declining to answer": 145,
+    "Claims ignorance": 119,
+    "Clarification": 92,
+    "Partial/half-answer": 79
+  },
+  "qnli_train_label_dist": {
+    "Contains Answer": 6001,
+    "No Answer": 5999
+  },
+  "qnli_test_label_dist": {
+    "No Answer": 2761,
+    "Contains Answer": 2702
+  },
+  "leakage_and_group_analysis": {
+    "train_president_counts": {
+      "Donald J. Trump": 1325,
+      "Barack Obama": 1010,
+      "George W. Bush": 714,
+      "Joseph R. Biden": 399
+    },
+    "test_president_missing_rate": 1.0,
+    "test_overlap_url_samples": 118,
+    "test_unseen_url_samples": 190,
+    "test_overlap_url_rate_pct": 38.31
+  }
+}
