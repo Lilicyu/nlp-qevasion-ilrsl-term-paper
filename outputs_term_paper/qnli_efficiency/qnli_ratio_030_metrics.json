@@ -1,0 +1,40 @@
+{
+  "accuracy": 0.8823,
+  "macro_precision": 0.8837,
+  "macro_recall": 0.8826,
+  "macro_f1": 0.8822,
+  "per_class": {
+    "Contains Answer": {
+      "label_id": 0,
+      "support": 2702,
+      "precision": 0.8573,
+      "recall": 0.9141,
+      "f1": 0.8848
+    },
+    "No Answer": {
+      "label_id": 1,
+      "support": 2761,
+      "precision": 0.9101,
+      "recall": 0.8511,
+      "f1": 0.8797
+    }
+  },
+  "confusion_matrix": [
+    [
+      2470,
+      232
+    ],
+    [
+      411,
+      2350
+    ]
+  ],
+  "meta": {
+    "train_ratio": 0.3,
+    "train_size": 3060,
+    "val_size": 1800,
+    "test_size": 5463,
+    "best_val_macro_f1": 0.87,
+    "elapsed_sec": 50.5
+  }
+}

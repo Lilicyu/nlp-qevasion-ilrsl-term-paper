@@ -1,0 +1,294 @@
+{
+  "model_name": "Qwen/Qwen2.5-3B-Instruct",
+  "zero_shot": {
+    "origin_test": {
+      "accuracy": 0.6429,
+      "macro_precision": 0.5667,
+      "macro_recall": 0.4236,
+      "macro_f1": 0.4014,
+      "per_class": {
+        "Clear Reply": {
+          "label_id": 0,
+          "support": 79,
+          "precision": 0.8333,
+          "recall": 0.1266,
+          "f1": 0.2198
+        },
+        "Ambivalent Reply": {
+          "label_id": 1,
+          "support": 206,
+          "precision": 0.7,
+          "recall": 0.8835,
+          "f1": 0.7811
+        },
+        "Clear Non-Reply": {
+          "label_id": 2,
+          "support": 23,
+          "precision": 0.1667,
+          "recall": 0.2609,
+          "f1": 0.2034
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          61,
+          8
+        ],
+        [
+          2,
+          182,
+          22
+        ],
+        [
+          0,
+          17,
+          6
+        ]
+      ],
+      "meta": {
+        "model_name": "Qwen/Qwen2.5-3B-Instruct",
+        "mode": "zero_shot",
+        "elapsed_sec": 19.5
+      }
+    },
+    "plus_vanilla_lrsl_test": {
+      "accuracy": 0.6429,
+      "macro_precision": 0.5477,
+      "macro_recall": 0.4236,
+      "macro_f1": 0.4025,
+      "per_class": {
+        "Clear Reply": {
+          "label_id": 0,
+          "support": 79,
+          "precision": 0.7692,
+          "recall": 0.1266,
+          "f1": 0.2174
+        },
+        "Ambivalent Reply": {
+          "label_id": 1,
+          "support": 206,
+          "precision": 0.6973,
+          "recall": 0.8835,
+          "f1": 0.7794
+        },
+        "Clear Non-Reply": {
+          "label_id": 2,
+          "support": 23,
+          "precision": 0.1765,
+          "recall": 0.2609,
+          "f1": 0.2105
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          62,
+          7
+        ],
+        [
+          3,
+          182,
+          21
+        ],
+        [
+          0,
+          17,
+          6
+        ]
+      ]
+    },
+    "plus_improved_lrsl_test": {
+      "accuracy": 0.6461,
+      "macro_precision": 0.5703,
+      "macro_recall": 0.4253,
+      "macro_f1": 0.4048,
+      "per_class": {
+        "Clear Reply": {
+          "label_id": 0,
+          "support": 79,
+          "precision": 0.8333,
+          "recall": 0.1266,
+          "f1": 0.2198
+        },
+        "Ambivalent Reply": {
+          "label_id": 1,
+          "support": 206,
+          "precision": 0.6958,
+          "recall": 0.8883,
+          "f1": 0.7804
+        },
+        "Clear Non-Reply": {
+          "label_id": 2,
+          "support": 23,
+          "precision": 0.1818,
+          "recall": 0.2609,
+          "f1": 0.2143
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          63,
+          6
+        ],
+        [
+          2,
+          183,
+          21
+        ],
+        [
+          0,
+          17,
+          6
+        ]
+      ]
+    }
+  },
+  "few_shot_3": {
+    "origin_test": {
+      "accuracy": 0.6656,
+      "macro_precision": 0.6784,
+      "macro_recall": 0.4013,
+      "macro_f1": 0.3716,
+      "per_class": {
+        "Clear Reply": {
+          "label_id": 0,
+          "support": 79,
+          "precision": 1.0,
+          "recall": 0.0253,
+          "f1": 0.0494
+        },
+        "Ambivalent Reply": {
+          "label_id": 1,
+          "support": 206,
+          "precision": 0.6781,
+          "recall": 0.9612,
+          "f1": 0.7952
+        },
+        "Clear Non-Reply": {
+          "label_id": 2,
+          "support": 23,
+          "precision": 0.3571,
+          "recall": 0.2174,
+          "f1": 0.2703
+        }
+      },
+      "confusion_matrix": [
+        [
+          2,
+          76,
+          1
+        ],
+        [
+          0,
+          198,
+          8
+        ],
+        [
+          0,
+          18,
+          5
+        ]
+      ],
+      "meta": {
+        "model_name": "Qwen/Qwen2.5-3B-Instruct",
+        "mode": "few_shot_3",
+        "elapsed_sec": 24.5
+      }
+    },
+    "plus_vanilla_lrsl_test": {
+      "accuracy": 0.6656,
+      "macro_precision": 0.6784,
+      "macro_recall": 0.4013,
+      "macro_f1": 0.3716,
+      "per_class": {
+        "Clear Reply": {
+          "label_id": 0,
+          "support": 79,
+          "precision": 1.0,
+          "recall": 0.0253,
+          "f1": 0.0494
+        },
+        "Ambivalent Reply": {
+          "label_id": 1,
+          "support": 206,
+          "precision": 0.6781,
+          "recall": 0.9612,
+          "f1": 0.7952
+        },
+        "Clear Non-Reply": {
+          "label_id": 2,
+          "support": 23,
+          "precision": 0.3571,
+          "recall": 0.2174,
+          "f1": 0.2703
+        }
+      },
+      "confusion_matrix": [
+        [
+          2,
+          76,
+          1
+        ],
+        [
+          0,
+          198,
+          8
+        ],
+        [
+          0,
+          18,
+          5
+        ]
+      ]
+    },
+    "plus_improved_lrsl_test": {
+      "accuracy": 0.6656,
+      "macro_precision": 0.6784,
+      "macro_recall": 0.4013,
+      "macro_f1": 0.3716,
+      "per_class": {
+        "Clear Reply": {
+          "label_id": 0,
+          "support": 79,
+          "precision": 1.0,
+          "recall": 0.0253,
+          "f1": 0.0494
+        },
+        "Ambivalent Reply": {
+          "label_id": 1,
+          "support": 206,
+          "precision": 0.6781,
+          "recall": 0.9612,
+          "f1": 0.7952
+        },
+        "Clear Non-Reply": {
+          "label_id": 2,
+          "support": 23,
+          "precision": 0.3571,
+          "recall": 0.2174,
+          "f1": 0.2703
+        }
+      },
+      "confusion_matrix": [
+        [
+          2,
+          76,
+          1
+        ],
+        [
+          0,
+          198,
+          8
+        ],
+        [
+          0,
+          18,
+          5
+        ]
+      ]
+    }
+  },
+  "total_elapsed_sec": 248.1
+}

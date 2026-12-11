@@ -1,0 +1,49 @@
+{
+  "model_name": "microsoft/deberta-v3-base",
+  "curve": [
+    {
+      "train_ratio": 0.1,
+      "train_size": 1020,
+      "accuracy": 0.8384,
+      "macro_f1": 0.8384,
+      "elapsed_sec": 33.7,
+      "cross_scenario_ilrsl": {
+        "val_selected_cfg": {
+          "q": 0.3,
+          "alpha": 0.15,
+          "tau": 0.15
+        },
+        "full_test_origin_f1": 0.8384,
+        "full_test_ilrsl_f1": 0.8384,
+        "full_test_ilrsl_acc": 0.8384,
+        "hard_count": 1704,
+        "hard_origin_f1": 0.6497,
+        "hard_ilrsl_f1": 0.6487
+      }
+    },
+    {
+      "train_ratio": 0.3,
+      "train_size": 3060,
+      "accuracy": 0.8823,
+      "macro_f1": 0.8822,
+      "elapsed_sec": 50.5,
+      "cross_scenario_ilrsl": null
+    },
+    {
+      "train_ratio": 1.0,
+      "train_size": 10200,
+      "accuracy": 0.9165,
+      "macro_f1": 0.9165,
+      "elapsed_sec": 141.9,
+      "cross_scenario_ilrsl": null
+    },
+    {
+      "train_ratio": "full_104k",
+      "train_size": 89031,
+      "accuracy": 0.9409,
+      "macro_f1": 0.9409,
+      "elapsed_sec": 717.0,
+      "cross_scenario_ilrsl": null
+    }
+  ]
+}

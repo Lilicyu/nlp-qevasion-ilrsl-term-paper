@@ -1,0 +1,50 @@
+{
+  "accuracy": 0.6786,
+  "macro_precision": 0.5781,
+  "macro_recall": 0.6508,
+  "macro_f1": 0.6019,
+  "per_class": {
+    "Clear Reply": {
+      "label_id": 0,
+      "support": 79,
+      "precision": 0.5325,
+      "recall": 0.519,
+      "f1": 0.5256
+    },
+    "Ambivalent Reply": {
+      "label_id": 1,
+      "support": 206,
+      "precision": 0.7917,
+      "recall": 0.7379,
+      "f1": 0.7638
+    },
+    "Clear Non-Reply": {
+      "label_id": 2,
+      "support": 23,
+      "precision": 0.4103,
+      "recall": 0.6957,
+      "f1": 0.5161
+    }
+  },
+  "confusion_matrix": [
+    [
+      41,
+      33,
+      5
+    ],
+    [
+      36,
+      152,
+      18
+    ],
+    [
+      0,
+      7,
+      16
+    ]
+  ],
+  "meta": {
+    "exp_name": "deberta_v3_base_hier512",
+    "best_gamma_from_oof": 0.6000000000000001
+  }
+}
