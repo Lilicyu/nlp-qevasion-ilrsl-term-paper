@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.hf_cache/
+*.pt
+*.bin
+*.safetensors
+*.zip
+.DS_Store
